@@ -1,6 +1,6 @@
 # Hi, I'm Tanvi Punjani 👋
 
-**Senior Data Analyst · Healthcare Data Science · Applied ML · Clinical Algorithms · Software & Product Development**
+**Senior Data Analyst · Data Science & Engineering· Applied AI & ML · Healthcare Technology · Software & Product Development**
 
 I build with **data, code, design, and curiosity**. My professional work spans healthcare research analytics, clinical algorithm development, statistical and ML methods, and earlier end-to-end frontend/web development. Outside my work in clinical research, I'm an independent product builder and artist.
 
