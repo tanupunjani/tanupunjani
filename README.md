@@ -53,7 +53,7 @@ This **collaborative study** covered **70,078 adult inpatients**, **2,281 manual
 
 **Your journey. Your pace.**
 
-[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/pd-bridge-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/)
+[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/parkinkind-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/)
 
 I founded, designed and developed ParkinKind as a native iPhone companion for voluntary Parkinson's observation journaling, medication routines and appointment preparation. It helps people and caregivers retain their own wording and prepare factual reports; it does not diagnose or monitor emergencies.
 
@@ -64,7 +64,7 @@ I founded, designed and developed ParkinKind as a native iPhone companion for vo
 
 **Beta status:** Version 1.0.0 build 1 was uploaded and processed, with an internal TestFlight installation reported successful. External Beta App Review was submitted; no external invitation or public App Store availability is claimed. The Apple individual-account eligibility inquiry remains open.
 
-[Product website preview](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/) · [iPhone source](https://github.com/tanupunjani/pd-bridge-ios) · [Engineering documentation](https://github.com/tanupunjani/pd-bridge-ios/tree/main/docs) · [Privacy](https://tanupunjani.github.io/pd-bridge-case-study/privacy.html) · [Support](https://tanupunjani.github.io/pd-bridge-case-study/support.html)
+[Product website preview](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/) · [iPhone source](https://github.com/tanupunjani/parkinkind-ios) · [Engineering documentation](https://github.com/tanupunjani/parkinkind-ios/tree/main/docs) · [Privacy](https://tanupunjani.github.io/pd-bridge-case-study/privacy.html) · [Support](https://tanupunjani.github.io/pd-bridge-case-study/support.html)
 
 ---
 
