@@ -1,13 +1,13 @@
 # Hi, I'm Tanvi Punjani 👋
 
-**Senior Data Analyst · Data Science & Engineering· Applied AI & ML · Healthcare Technology · Software & Product Development**
+**Senior Data Analyst · Founder of ParkinKind · Data Science & Engineering · Applied AI & ML · Software & Product Development**
 
 I build with **data, code, design, and curiosity**. My professional work spans healthcare research analytics, clinical algorithm development, statistical and ML methods, and earlier end-to-end frontend/web development. Outside my work in clinical research, I'm an independent product builder and artist.
 
 **Currently:** Senior Data Analyst at **The Research Institute of St. Joe's Hamilton**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvipunjani/)
-[![ParkinKind](https://img.shields.io/badge/ParkinKind-Explore_the_product-7C496D)](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/)
+[![ParkinKind](https://img.shields.io/badge/ParkinKind-Explore_the_product-7C496D)](https://parkinkind.com/)
 [![Research](https://img.shields.io/badge/Research-2026_publication-425A74)](https://doi.org/10.3389/fphar.2026.1812502)
 
 ---
@@ -53,18 +53,18 @@ This **collaborative study** covered **70,078 adult inpatients**, **2,281 manual
 
 **Your journey. Your pace.**
 
-[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/parkinkind-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/)
+[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/parkinkind-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://parkinkind.com/)
 
 I founded, designed and developed ParkinKind as a native iPhone companion for voluntary Parkinson's observation journaling, medication routines and appointment preparation. It helps people and caregivers retain their own wording and prepare factual reports; it does not diagnose or monitor emergencies.
 
-- **Product and design:** discovery, usability research, accessibility-first information architecture, the Velvet Sunrise brand, the gradient bridge mark, and a calm native motion system.
+- **Product and design:** discovery, usability research, accessible information architecture, the Velvet Sunrise brand, and a calm native motion system. The native app currently retains its gradient bridge mark; the website uses the newer brain-and-journal logo.
 - **SwiftUI engineering:** Home, Track, Insights and Visits; categorized observations, searchable correction history, medication schedules and explicit dose actions, local voice notes, descriptive charts, caregiver-assisted entries, and selected appointment PDF reports.
 - **Privacy architecture:** encrypted on-device records using CryptoKit AES-GCM, protected local files, a device-only Keychain key, and user-directed encrypted export and restore. No app account or hosted diary in V1.
-- **Quality and release work:** automated source and vault checks, synthetic-data simulator and iPhone testing, GitHub Actions, an accessible product site, and TestFlight build preparation.
+- **Quality and release work:** automated source and vault checks, synthetic-data simulator and iPhone testing, GitHub Actions, the product website, and a limited TestFlight beta.
 
-**Beta status:** Version 1.0.0 build 1 was uploaded and processed, with an internal TestFlight installation reported successful. External Beta App Review was submitted; no external invitation or public App Store availability is claimed. The Apple individual-account eligibility inquiry remains open.
+**Beta status:** Version 1.0.0 build 1 passed external Beta App Review and is available through a limited TestFlight beta. Full App Store publication has not occurred. Apple account-eligibility and privacy questions remain open. A separate build 2 candidate exists only locally and has not been distributed.
 
-[Product website preview](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/) · [iPhone source](https://github.com/tanupunjani/parkinkind-ios) · [Engineering documentation](https://github.com/tanupunjani/parkinkind-ios/tree/main/docs) · [Privacy](https://tanupunjani.github.io/pd-bridge-case-study/privacy.html) · [Support](https://tanupunjani.github.io/pd-bridge-case-study/support.html)
+[Product website](https://parkinkind.com/) · [iPhone source](https://github.com/tanupunjani/parkinkind-ios) · [Engineering documentation](https://github.com/tanupunjani/parkinkind-ios/tree/main/docs) · [Privacy](https://parkinkind.com/privacy) · [Support](https://parkinkind.com/support)
 
 ---
 
@@ -97,6 +97,6 @@ Design and engineering are connected disciplines for me. I'm also an artist, whi
 
 ---
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://tanupunjani.github.io/pd-bridge-case-study/preview/parkinkind-2026-12-03/) · [Research publication](https://doi.org/10.3389/fphar.2026.1812502)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://parkinkind.com/) · [Research publication](https://doi.org/10.3389/fphar.2026.1812502)
 
 *Institutional data, protected research code, patient-level records and confidential employer materials are intentionally not published in my GitHub repositories.*
