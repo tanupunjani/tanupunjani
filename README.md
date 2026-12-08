@@ -51,13 +51,17 @@ This **collaborative study** covered **70,078 adult inpatients**, **2,281 manual
 
 ## 🌸 ParkinKind — independent iOS product
 
+<p align="center">
+  <a href="https://parkinkind.com/"><img src="https://parkinkind.com/assets/brand/approved-brain-journal.svg" width="124" alt="ParkinKind approved brain-and-journal logo"></a>
+</p>
+
 **Your journey. Your pace.**
 
 [![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/parkinkind-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://parkinkind.com/)
 
 I founded, designed and developed ParkinKind as a native iPhone companion for voluntary Parkinson's observation journaling, medication routines and appointment preparation. It helps people and caregivers retain their own wording and prepare factual reports; it does not diagnose or monitor emergencies.
 
-- **Product and design:** discovery, usability research, accessible information architecture, the Velvet Sunrise brand, and a calm native motion system. The native app currently retains its gradient bridge mark; the website uses the newer brain-and-journal logo.
+- **Product and design:** discovery, usability research, accessible information architecture, the Velvet Sunrise brand, and a calm native motion system. The approved brain-and-journal logo appears across the website, LinkedIn Company Page and this profile. The currently distributed native iOS build retains its existing gradient bridge app icon.
 - **SwiftUI engineering:** Home, Track, Insights and Visits; categorized observations, searchable correction history, medication schedules and explicit dose actions, local voice notes, descriptive charts, caregiver-assisted entries, and selected appointment PDF reports.
 - **Privacy architecture:** encrypted on-device records using CryptoKit AES-GCM, protected local files, a device-only Keychain key, and user-directed encrypted export and restore. No app account or hosted diary in V1.
 - **Quality and release work:** automated source and vault checks, synthetic-data simulator and iPhone testing, GitHub Actions, the product website, and a limited TestFlight beta.
