@@ -57,18 +57,18 @@ This **collaborative study** covered **70,078 adult inpatients**, **2,281 manual
 
 **Your journey. Your pace.**
 
-[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://raw.githubusercontent.com/tanupunjani/parkinkind-ios/main/screenshots/parkinkind-v1/store-6.9/02-home.jpg)](https://parkinkind.com/)
+[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://parkinkind.com/assets/screenshots/home.jpg)](https://parkinkind.com/)
 
 I founded, designed and developed ParkinKind as a native iPhone companion for voluntary Parkinson's observation journaling, medication routines and appointment preparation. It helps people and caregivers retain their own wording and prepare factual reports; it does not diagnose or monitor emergencies.
 
 - **Product and design:** discovery, usability research, accessible information architecture, the Velvet Sunrise brand, and a calm native motion system. The approved brain-and-journal logo appears across the website, LinkedIn Company Page and this profile. The currently distributed native iOS build retains its existing gradient bridge app icon.
-- **SwiftUI engineering:** Home, Track, Insights and Visits; categorized observations, searchable correction history, medication schedules and explicit dose actions, local voice notes, descriptive charts, caregiver-assisted entries, and selected appointment PDF reports.
-- **Privacy architecture:** encrypted on-device records using CryptoKit AES-GCM, protected local files, a device-only Keychain key, and user-directed encrypted export and restore. No app account or hosted diary in V1.
-- **Quality and release work:** automated source and vault checks, synthetic-data simulator and iPhone testing, GitHub Actions, the product website, and a limited TestFlight beta.
+- **Native iOS product:** observation journaling, user-entered routines, local voice notes, descriptive summaries, caregiver-assisted entries, and selected appointment reports.
+- **Privacy:** personal entries are stored on device, with user-directed export and restore. The website does not collect app diary entries.
+- **Quality and release work:** synthetic-data testing, the product website, and a limited TestFlight beta.
 
-**Beta status:** Version 1.0.0 build 1 passed external Beta App Review and is available through a limited TestFlight beta. Full App Store publication has not occurred. Apple account-eligibility and privacy questions remain open. A separate build 2 candidate exists only locally and has not been distributed.
+**Beta status:** Version 1.0.0 build 1 passed external Beta App Review and is available through a limited TestFlight beta. Full App Store publication has not occurred. Apple account-eligibility and privacy questions remain open.
 
-[Product website](https://parkinkind.com/) · [iPhone source](https://github.com/tanupunjani/parkinkind-ios) · [Engineering documentation](https://github.com/tanupunjani/parkinkind-ios/tree/main/docs) · [Privacy](https://parkinkind.com/privacy) · [Support](https://parkinkind.com/support)
+[Product website](https://parkinkind.com/) · [Public showcase](https://github.com/tanupunjani/parkinkind-showcase) · [Privacy](https://parkinkind.com/privacy) · [Support](https://parkinkind.com/support)
 
 ---
 
