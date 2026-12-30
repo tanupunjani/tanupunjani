@@ -57,7 +57,7 @@ This **collaborative study** covered **70,078 adult inpatients**, **2,281 manual
 
 **Your journey. Your pace.**
 
-[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://parkinkind.com/assets/screenshots/home.jpg)](https://parkinkind.com/)
+[![Actual ParkinKind Home screen captured in the iOS Simulator with synthetic demonstration data](https://parkinkind.com/assets/screenshots/home-synthetic.jpg)](https://parkinkind.com/)
 
 I founded, designed and developed ParkinKind as a native iPhone companion for voluntary Parkinson's observation journaling, medication routines and appointment preparation. It helps people and caregivers retain their own wording and prepare factual reports; it does not diagnose or monitor emergencies.
 
@@ -66,9 +66,9 @@ I founded, designed and developed ParkinKind as a native iPhone companion for vo
 - **Privacy:** personal entries are stored on device, with user-directed export and restore. The website does not collect app diary entries.
 - **Quality and release work:** synthetic-data testing, the product website, and a limited TestFlight beta.
 
-**Beta status:** Version 1.0.0 build 1 passed external Beta App Review and is available through a limited TestFlight beta. Full App Store publication has not occurred. Apple account-eligibility and privacy questions remain open.
+**Beta status:** Version 1.0.0 build 1 previously passed external Beta App Review. Current build availability has not been independently reconfirmed. Full App Store publication has not been confirmed.
 
-[Product website](https://parkinkind.com/) · [Public showcase](https://github.com/tanupunjani/parkinkind-showcase) · [Privacy](https://parkinkind.com/privacy) · [Support](https://parkinkind.com/support)
+[Product website](https://parkinkind.com/) · [Public showcase](https://github.com/tanupunjani/parkinkind-showcase) · [Privacy](https://parkinkind.com/privacy) · [Support](https://parkinkind.com/support) · [Resources](https://parkinkind.com/resources) · [Printable planner](https://parkinkind.com/planner)
 
 ---
 
