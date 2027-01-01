@@ -1,0 +1,17 @@
+# Local credentials and cloud state
+.env
+.env.*
+!.env.example
+!.env.sample
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*service_account*.json
+application_default_credentials.json
+.gcp/
+.terraform/
+*.tfstate
+*.tfstate.*
