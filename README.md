@@ -8,7 +8,7 @@ I build with **data, code, design, and curiosity**. My professional work spans h
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvipunjani/)
 [![ParkinKind](https://img.shields.io/badge/ParkinKind-Explore_the_product-7C496D)](https://parkinkind.com/)
-[![Research](https://img.shields.io/badge/Research-2_peer--reviewed_publications-425A74)](https://doi.org/10.3389/fphar.2026.1812502)
+[![Research](https://img.shields.io/badge/Research-2_peer--reviewed_publications-425A74)](https://github.com/tanupunjani#peer-reviewed-publications)
 
 ---
 
@@ -95,6 +95,6 @@ Design and engineering are connected disciplines for me. I'm also an artist, whi
 
 ---
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://parkinkind.com/) · [Research publications](https://doi.org/10.3389/fphar.2026.1812502)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://parkinkind.com/) · [Research publications](https://github.com/tanupunjani#peer-reviewed-publications)
 
 *Institutional data, protected research code, patient-level records and confidential employer materials are intentionally not published in my GitHub repositories.*
