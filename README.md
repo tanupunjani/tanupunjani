@@ -8,7 +8,7 @@ I build with **data, code, design, and curiosity**. My professional work spans h
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanvipunjani/)
 [![ParkinKind](https://img.shields.io/badge/ParkinKind-Explore_the_product-7C496D)](https://parkinkind.com/)
-[![Research](https://img.shields.io/badge/Research-2026_publication-425A74)](https://doi.org/10.3389/fphar.2026.1812502)
+[![Research](https://img.shields.io/badge/Research-2_peer--reviewed_publications-425A74)](https://doi.org/10.3389/fphar.2026.1812502)
 
 ---
 
@@ -32,20 +32,14 @@ Designed and developed the computational implementation of a **71-deficit Electr
 - Formally handed over the implementation code to Hamilton Health Sciences, where it was adopted as a foundation for further frailty-index development.
 
 
-### QT-MACE — clinical analytics, statistical modeling and ML research
+### QTP-MACE — medication safety research
 
-Lead the analytical/ML research workstream examining QT-prolonging medication exposures and major adverse cardiovascular outcomes, with research data involving approximately **150,000 patients** (reported project scale), alongside research statisticians, physicians, and McMaster University collaborators.
+Contributed EHR cohort construction, data-quality validation and analytical methods for **QTP-MACE** (QT-prolonging medications and major adverse cardiac events), a CIHR-funded observational research program on medication safety and major adverse cardiac events ([NCT07374263](https://clinicaltrials.gov/study/NCT07374263)). Co-authored the [2026 study protocol in *BMJ Open*](https://doi.org/10.1136/bmjopen-2026-124321) and the related [peer-reviewed Epic EMR validation study in *Frontiers in Pharmacology*](https://doi.org/10.3389/fphar.2026.1812502). The *BMJ Open* article is a protocol, not a completed outcomes report.
 
-- Develop research cohorts and analytical datasets; resolve medication, event-timing, quality and data-definition challenges across complex EHR sources.
-- Work with regression and gradient-boosting methods and explore offline clinical NLP and LLM-assisted text-extraction methods in **authorized research settings**.
-- Work end to end with clinical researchers: study discovery → data acquisition and cleaning → statistical analysis → model exploration → interpretation and review.
-- Provide guidance and training to research and co-op students on data cleaning, statistics, validation, reproducible analysis and responsible clinical AI experimentation.
+### Peer-reviewed publications
 
-### Peer-reviewed publication
-
-Co-author of [*Characterization and validation of electronic medical record data for pharmacoepidemiologic research*](https://doi.org/10.3389/fphar.2026.1812502), *Frontiers in Pharmacology* (2026).
-
-This **collaborative study** covered **70,078 adult inpatients**, **2,281 manually reviewed patient charts**, and **43 relevant Epic tables**. My credited contributions include **software, formal analysis, data curation, investigation, and validation**. The counts describe the study as a whole rather than individual productivity.
+- **December 26, 2026 — fifth of 18 authors.** Holbrook A, Verma A, Ma J, Schneider T, **Punjani T**, et al. [*Do QT-prolonging medications cause major adverse cardiac events (QTP-MACE)? Protocol for an electronic medical record platform observational study*](https://doi.org/10.1136/bmjopen-2026-124321). *BMJ Open*. 2026;16:e124321. All authors contributed to study design and protocol editing/approval; this is a published observational study protocol.
+- **July 21, 2026 — second of six authors.** Schneider T, **Punjani T**, Matos Silva J, Mbuagbaw L, Gibson P, Holbrook AM. [*Characterization and validation of electronic medical record data for pharmacoepidemiologic research*](https://doi.org/10.3389/fphar.2026.1812502). *Frontiers in Pharmacology*. 2026;17:1812502. Credited contributions: software, formal analysis, data curation, investigation, validation, resources, and writing (review and editing). The **study team** analyzed 70,078 adult inpatients and 108,598 admissions, used 2,281 patient charts for manual validation, mapped 43 relevant tables, and found >95% agreement for 34 of 46 clinical data concepts.
 
 ---
 
@@ -101,6 +95,6 @@ Design and engineering are connected disciplines for me. I'm also an artist, whi
 
 ---
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://parkinkind.com/) · [Research publication](https://doi.org/10.3389/fphar.2026.1812502)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/tanvipunjani/) · [ParkinKind](https://parkinkind.com/) · [Research publications](https://doi.org/10.3389/fphar.2026.1812502)
 
 *Institutional data, protected research code, patient-level records and confidential employer materials are intentionally not published in my GitHub repositories.*
